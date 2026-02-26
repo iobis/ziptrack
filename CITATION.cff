@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: ziptrack
+type: software
+abstract: Binning and analysis of tracking data
+url: https://github.com/iobis/ziptrack
+license: MIT
+authors:
+  - given-names: Pieter
+    family-names: Provoost
+    orcid: "https://orcid.org/0000-0002-4236-0384"
+  - given-names: Samuel
+    family-names: Bosch
+  - name: Intergovernmental Oceanographic Commission of UNESCO
+    alias: IOC-UNESCO
+    website: "https://obis.org"
+keywords:
+  - animal-tracking
+  - r-package
+date-released: 2018-11-15
